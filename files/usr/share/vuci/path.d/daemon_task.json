@@ -1,0 +1,3 @@
+[
+    { "/daemon_task/{service_group}/{sid}": "services/daemon_task" }
+]

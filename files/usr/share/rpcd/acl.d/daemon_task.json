@@ -1,0 +1,15 @@
+{
+  "services/daemon_task": {
+    "description": "Daemon-task endpoint",
+    "read": {
+      "api": [
+        "/daemon_task/*"
+      ]
+    },
+    "write": {
+      "api": [
+        "/daemon_task/*"
+      ]
+    }
+  }
+}
